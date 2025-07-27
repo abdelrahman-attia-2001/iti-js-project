@@ -1,0 +1,217 @@
+{
+  "sofa": [
+    {
+      "name": "Elegant Velvet Sofa",
+      "price": "$799",
+      "sizeType": "2-Seater, 3-Seater, L-Shape",
+      "sizes": [
+        {
+          "type": "2-Seater",
+          "length": "180 cm",
+          "width": "80 cm",
+          "height": "85 cm"
+        },
+        {
+          "type": "3-Seater",
+          "length": "200 cm",
+          "width": "85 cm",
+          "height": "90 cm"
+        },
+        {
+          "type": "L-Shape",
+          "length": "250 cm",
+          "width": "90 cm",
+          "height": "90 cm"
+        }
+      ],
+      "description": "This luxurious velvet sofa blends comfort and elegance.\nPerfect for modern living rooms.\nCrafted with durable wood frame.\nHigh-density foam for lasting support.\nStain-resistant velvet fabric.\nAvailable in multiple colors.\nEasy to clean and maintain.\nAdds sophistication to any space.",
+      "image": "https://preview.colorlib.com/theme/furn/assets/img/gallery/popular1.png.webp"
+    },
+    {
+      "name": "Classic Leather Sofa",
+      "price": "$950",
+      "sizeType": "2-Seater, 3-Seater, Recliner",
+      "sizes": [
+        {
+          "type": "2-Seater",
+          "length": "190 cm",
+          "width": "85 cm",
+          "height": "90 cm"
+        },
+        {
+          "type": "3-Seater",
+          "length": "210 cm",
+          "width": "90 cm",
+          "height": "95 cm"
+        },
+        {
+          "type": "Recliner",
+          "length": "200 cm",
+          "width": "100 cm",
+          "height": "100 cm"
+        }
+      ],
+      "description": "Premium leather upholstery with timeless design.\nDeep cushions for extra comfort.\nReclining mechanism for added relaxation.\nIdeal for classic interiors.\nBuilt on a sturdy hardwood base.\nSmooth stitching details.\nResistant to wear and tear.\nCombines style and function perfectly.",
+      "image": "https://preview.colorlib.com/theme/furn/assets/img/gallery/popular9.png.webp"
+    },
+    {
+      "name": "Minimalist Fabric Sofa",
+      "price": "$620",
+      "sizeType": "1-Seater, 2-Seater, Sectional",
+      "sizes": [
+        {
+          "type": "1-Seater",
+          "length": "90 cm",
+          "width": "80 cm",
+          "height": "85 cm"
+        },
+        {
+          "type": "2-Seater",
+          "length": "180 cm",
+          "width": "80 cm",
+          "height": "85 cm"
+        },
+        {
+          "type": "Sectional",
+          "length": "240 cm",
+          "width": "90 cm",
+          "height": "85 cm"
+        }
+      ],
+      "description": "A sleek and modern design with clean lines.\nSoft fabric with neutral tone.\nCompact yet spacious.\nIdeal for small spaces.\nCushions made of soft sponge.\nStrong metal frame.\nLightweight and easy to move.\nA great choice for any minimalist home.",
+      "image": "https://preview.colorlib.com/theme/furn/assets/img/gallery/popular2.png.webp"
+    }
+  ],
+  "table": [
+    {
+      "name": "Modern Glass Coffee Table",
+      "price": "$199",
+      "sizeType": "Small, Medium, Large",
+      "sizes": [
+        {
+          "length": "100 cm",
+          "width": "50 cm",
+          "height": "45 cm"
+        }
+      ],
+      "description": "Tempered glass top with chrome legs.\nPerfect for contemporary interiors.\nEasy to assemble.\nSturdy and stylish.\nSmooth surface, easy to clean.\nAdds elegance to your living room.\nIdeal for tea, books, and d\u00e9cor.\nSafe rounded edges for kids.",
+      "image": "https://www.vigfurniture.com/media/catalog/product/cache/6d4faa98f2b48c05dae02148ead85f2f/c/l/clarion_78519_2.jpg"
+    },
+    {
+      "name": "Wooden Dining Table",
+      "price": "$549",
+      "sizeType": "4-Seater, 6-Seater, 8-Seater",
+      "sizes": [
+        {
+          "length": "180 cm",
+          "width": "90 cm",
+          "height": "75 cm"
+        }
+      ],
+      "description": "Solid wood construction with rich finish.\nIdeal for family dinners.\nScratch-resistant surface.\nClassic rectangular shape.\nComfortably seats your guests.\nSturdy legs with cross support.\nWarm tones fit all interiors.\nGreat for hosting and everyday use.",
+      "image": "https://media.istockphoto.com/id/1357428297/photo/table-dining-table-round-dining-table.jpg?s=612x612&w=0&k=20&c=ZWXB-my2VWaAVKlsy9i63cGB2iPFIuKPxflij6Oypls="
+    },
+    {
+      "name": "Foldable Study Table",
+      "price": "$129",
+      "sizeType": "Standard, Compact",
+      "sizes": [
+        {
+          "length": "100 cm",
+          "width": "60 cm",
+          "height": "75 cm"
+        }
+      ],
+      "description": "Perfect for small apartments and dorms.\nFoldable for easy storage.\nDurable MDF surface.\nMetal frame ensures stability.\nComes with a drawer.\nMinimalist design.\nGreat for students and professionals.\nEasy to move and clean.",
+      "image": "https://www.innofur.com/cdn/shop/products/ST05Open.676_1024x1024.png?v=1636908849"
+    }
+  ],
+  "chair": [
+    {
+      "name": "Ergonomic Office Chair",
+      "price": "$230",
+      "sizeType": "Standard, High Back",
+      "sizes": [
+        {
+          "length": "70 cm",
+          "width": "70 cm",
+          "height": "120 cm"
+        }
+      ],
+      "description": "Designed for long working hours.\nAdjustable height and armrests.\nBreathable mesh back.\nLumbar support for spine.\n360-degree swivel.\nSmooth-rolling wheels.\nStrong base with 5 legs.\nProfessional look and feel.",
+      "image": "https://hbada.com/cdn/shop/files/hbada_p3_ergonomic_chair_black_white-background_graph.webp?v=1739953823&width=1200"
+    },
+    {
+      "name": "Wooden Rocking Chair",
+      "price": "$310",
+      "sizeType": "Classic Size",
+      "sizes": [
+        {
+          "length": "100 cm",
+          "width": "60 cm",
+          "height": "110 cm"
+        }
+      ],
+      "description": "Perfect for relaxation.\nMade of natural teak wood.\nSmooth rocking motion.\nCurved backrest for comfort.\nTraditional style.\nPolished and lacquered finish.\nGreat for nurseries or patios.\nBuilt to last for years.",
+      "image": "https://m.media-amazon.com/images/I/71JOr1e5dFL._AC_SX522_.jpg"
+    },
+    {
+      "name": "Modern Dining Chair",
+      "price": "$120",
+      "sizeType": "Standard",
+      "sizes": [
+        {
+          "length": "45 cm",
+          "width": "45 cm",
+          "height": "90 cm"
+        }
+      ],
+      "description": "Simple and sleek design.\nComfortable cushioned seat.\nAvailable in vibrant colors.\nSolid metal legs.\nBlends with any table style.\nEasy to clean.\nStackable for space-saving.\nGreat addition to your dining room.",
+      "image": "https://ottomanson.com/wp-content/uploads/2023/11/PLM-BE-AC_frontal_view_in_white_background.jpeg"
+    }
+  ],
+  "bed": [
+    {
+      "name": "Queen Size Platform Bed",
+      "price": "$899",
+      "sizeType": "Twin, Queen, King",
+      "sizes": [
+        {
+          "length": "200 cm",
+          "width": "160 cm",
+          "height": "90 cm"
+        }
+      ],
+      "description": "Low-profile bed with modern design.\nSolid wooden slats for support.\nNo box spring needed.\nHeadboard included.\nDark walnut finish.\nQuick assembly.\nNoise-free frame.\nDurable and stylish choice.",
+      "image": "https://cb.scene7.com/is/image/Crate/GatherQnBdIvorySOSSS22_3D/$web_plp_card$/240201123749/gather-white-upholstered-bed.jpg"
+    },
+    {
+      "name": "Upholstered Storage Bed",
+      "price": "$1049",
+      "sizeType": "Full, Queen, King",
+      "sizes": [
+        {
+          "length": "210 cm",
+          "width": "170 cm",
+          "height": "95 cm"
+        }
+      ],
+      "description": "Bed with built-in storage drawers.\nSoft upholstered headboard.\nIdeal for small bedrooms.\nSmooth gliding drawers.\nNeutral fabric matches d\u00e9cor.\nStrong wooden frame.\nComfort and utility combined.\nModern and space-saving.",
+      "image": "https://www.ethanallen.com/dw/image/v2/AAKH_PRD/on/demandware.static/-/Sites-main/default/dwe8a936d6/images/large_gray/202695G3_2355_1_939_46332_OPEN_di_FL.jpg?sw=800&sh=800&sm=fit&strip=false"
+    },
+    {
+      "name": "Bunk Bed for Kids",
+      "price": "$699",
+      "sizeType": "Twin Over Twin, Twin Over Full",
+      "sizes": [
+        {
+          "length": "195 cm",
+          "width": "100 cm",
+          "height": "160 cm"
+        }
+      ],
+      "description": "Perfect space-saver for kids' rooms.\nSturdy metal frame.\nSafety guardrails on top bunk.\nLadder for easy access.\nFun and functional.\nEasy to assemble.\nFits standard mattresses.\nAvailable in various colors.",
+      "image": "https://casakids.com/cdn/shop/products/lolostairsleftwhite_2000x.png?v=1622060086"
+    }
+  ]
+}

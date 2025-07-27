@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>product details</title>
+    <link rel="stylesheet" href="./css/prodac.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mea+Culpa&family=Poiret+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./css/prodac.css" />
+    <link rel="stylesheet" href="./css/cards.css" />
+    <link rel="stylesheet" href="./css/home.css" />
+    <link rel="stylesheet" href="./css/dark.css" />
+  </head>
+
+  <body>
+    <div class="header">
+      <div>
+        <img class="logo" src="./images/logo.png" />
+      </div>
+      <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="products.html">Product</a>
+        <a href="about.html">About</a>
+        <div class="dropdown">
+          <a href="#">Page</a>
+          <div class="dropdown-content">
+            <a href="cards.html">Card</a>
+            <a href="./Fur-Project/categoryproduct.html">Categories</a>
+            <a href="./checkout.html">Checkout</a>
+            <a href="product-details.html">Product Details</a>
+          </div>
+        </div>
+        <div class="dropblog">
+          <!-- <a href="#">Blog</a>
+                <div class="dropblogcontent">
+                    <a href="#">Blogs</a>
+                    <a href="#">Blog Details</a>
+                    <a href="#">Element</a>
+                </div> -->
+        </div>
+      </div>
+
+      <div class="input">
+        <input
+          type="text"
+          placeholder="Search Products"
+          class="underline-input"
+        />
+        <img src="./images/icons8-search-48.png" class="Search-icon" />
+      </div>
+      <a class="account" href="login.html">My Account</a>
+      <div class="nav-card-span-icon">
+        <a href="./checkout.html"
+          ><img src="./images/card.svg" class="card-icon"
+        /></a>
+        <div class="nav-card-span"><span id="num-cart"></span></div>
+      </div>
+    </div>
+    <div class="card-page-header">
+      <img src="./images/h2_hero.png" alt="img" />
+      <div>
+        <div class="card-page-header-container">
+          <h1>product details</h1>
+          <div class="card-page-header-container-a">
+            <a href="index.html">Home</a>
+            <i class="fa-solid fa-angle-right"></i>
+            <a href="product-details.html">Product details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec3">
+      <div class="img">
+        <div>
+          <img id="productImage" src="" alt="Product Image" />
+        </div>
+      </div>
+
+      <div class="product-container">
+        <div class="productData">
+          <h2 id="productName"></h2>
+          <div class="price" id="productPrice"></div>
+
+          <div class="info">
+            <span>Category</span> : <span class="value">Household</span>
+          </div>
+          <div class="info">
+            <span>Availability</span> : <span class="value">In Stock</span>
+          </div>
+
+          <div class="desc" id="productDesc"></div>
+        </div>
+
+        <div class="quantity">
+          <button id="mins-item">-</button>
+          <span id="num-item">1</span>
+          <button id="plus_item">+</button>
+        </div>
+
+        <div class="add-to-cart">
+          <button class="add-btn">ADD TO CART</button>
+          <div class="fav">♡</div>
+        </div>
+
+        <div class="social-icons">
+          <a href="#" class="facebook">f</a>
+          <a href="#" class="twitter">t</a>
+          <a href="#" class="linkedin">in</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="footer-dots-1-bg">
+        <div class="footer-dots-1">
+          <div class="footer-dots-container">
+            <div class="footer-dots-1-cards">
+              <div class="footer-dots-1-card">
+                <div class="footer-dots-1-card-img">
+                  <img src="./imgs/services1.svg" alt="services1" />
+                </div>
+                <div class="footer-dots-1-card-p">
+                  <p class="footer-dots-1-card-p1">Fast & Free Delivery</p>
+                  <p class="footer-dots-1-card-p2">
+                    Free delivery on all orders
+                  </p>
+                </div>
+              </div>
+              <div class="footer-dots-1-card">
+                <div class="footer-dots-1-card-img">
+                  <img src="./imgs/services2.svg" alt="services1" />
+                </div>
+                <div class="footer-dots-1-card-p">
+                  <p class="footer-dots-1-card-p1">Fast & Free Delivery</p>
+                  <p class="footer-dots-1-card-p2">
+                    Free delivery on all orders
+                  </p>
+                </div>
+              </div>
+              <div class="footer-dots-1-card">
+                <div class="footer-dots-1-card-img">
+                  <img src="./imgs/services3.svg" alt="services1" />
+                </div>
+                <div class="footer-dots-1-card-p">
+                  <p class="footer-dots-1-card-p1">Fast & Free Delivery</p>
+                  <p class="footer-dots-1-card-p2">
+                    Free delivery on all orders
+                  </p>
+                </div>
+              </div>
+              <div class="footer-dots-1-card">
+                <div class="footer-dots-1-card-img">
+                  <img src="./imgs/services4.svg" alt="services1" />
+                </div>
+                <div class="footer-dots-1-card-p">
+                  <p class="footer-dots-1-card-p1">Fast & Free Delivery</p>
+                  <p class="footer-dots-1-card-p2">
+                    Free delivery on all orders
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-dots-2">
+        <div class="footer-dots-container">
+          <div class="footer-dots-2-card">
+            <div class="footer-dots-2-logo">
+              <div class="footer-dots-2-logo-img">
+                <a href="#">
+                  <img src="./imgs/logo2_footer.png.webp" alt="" />
+                </a>
+              </div>
+
+              <p class="footer-dots-2-logo-p">
+                Suspendisse varius enim in eros elementum tristique. Duis
+                cursus, mi quis viverra ornare, eros dolor interdum nulla.
+              </p>
+              <div class="footer-dots-2-logo-is">
+                <a class="" href="#">
+                  <div class="footer-dots-2-logo-i">
+                    <i class="fa-brands fa-facebook-f"></i>
+                  </div>
+                </a>
+                <a href="#">
+                  <div class="footer-dots-2-logo-i">
+                    <i class="fa-brands fa-twitter"></i>
+                  </div>
+                </a>
+                <a href="#">
+                  <div class="footer-dots-2-logo-i">
+                    <i class="fa-brands fa-pinterest-p"></i>
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="footer-dots-2-links">
+              <h6 class="ooter-dots-2-links-h">Quick links</h6>
+              <a href="#" class="footer-dots-2-a">Image Licensin </a>
+              <a href="#" class="footer-dots-2-a"> Style Guide </a>
+              <a href="#" class="footer-dots-2-a"> Privacy Policy </a>
+            </div>
+            <div class="footer-dots-2-links">
+              <h6 class="ooter-dots-2-links-h">Shop Category</h6>
+              <a href="#" class="footer-dots-2-a">Image Licensin </a>
+              <a href="#" class="footer-dots-2-a"> Style Guide </a>
+              <a href="#" class="footer-dots-2-a"> Privacy Policy </a>
+            </div>
+            <div class="footer-dots-2-links">
+              <h6 class="ooter-dots-2-links-h">Pertners</h6>
+              <a href="#" class="footer-dots-2-a">Image Licensin </a>
+              <a href="#" class="footer-dots-2-a"> Style Guide </a>
+              <a href="#" class="footer-dots-2-a"> Privacy Policy </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button id="darkModeToggle" class="toggle-btn-dar" onclick="toggleMode()">
+      🌙
+    </button>
+    
+    <script src="./js/script.js"></script>
+    <script src="./js/dark.js"></script>
+    <script src="./js/cards.js"></script>
+  </body>
+</html>
