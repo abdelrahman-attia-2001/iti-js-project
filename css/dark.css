@@ -399,7 +399,7 @@ body.dark-mode .section3-tabs.active-tab {
   }
 
   .add-btn {
-    background-color: #007bff;
+    /* background-color: #007bff; */
     color: white;
     border: none;
     padding: 10px 20px;
@@ -417,7 +417,7 @@ body.dark-mode .section3-tabs.active-tab {
     margin-right: 10px;
     text-decoration: none;
     font-size: 18px;
-    color: #333;
+    color: white;
   }
 
   /* ----------------- Dark Mode ----------------- */
@@ -446,11 +446,14 @@ body.dark-mode .section3-tabs.active-tab {
   }
 
   body.dark-mode .add-btn {
-    background-color: #0d6efd;
+    padding: 10px 15px;
+    background-color: #413f3f;
+    color: white;
+    border: 1px solid white;
   }
 
   body.dark-mode .fav {
-    color: #ff5e5e;
+    color:red;
   }
 
   body.dark-mode .social-icons a {

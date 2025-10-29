@@ -225,7 +225,7 @@ body {
 .p2 {
     display: block;
     align-items: flex-start;
-    padding: 20px;
+    padding: 10px 20px;
     margin-left: 20px;
     flex-wrap: wrap;
     text-align: left;

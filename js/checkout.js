@@ -44,7 +44,6 @@ document.querySelector(".login-btn").addEventListener("click", function () {
   var email = inputs[0].value;
   var password = inputs[1].value;
   var emailRegex = /^[\w.-]+@[a-zA-Z]+\.[a-zA-Z]{2,}$/;
-  var emaillocal = window.localStorage.getItem("email");
   var users = JSON.parse(window.localStorage.getItem("users")) || [];
   let isValid = true;
   const user = users.find((u) => u.email === email);

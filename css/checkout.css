@@ -23,6 +23,9 @@
   margin-top: 30px;
   margin-bottom: 30px;
 }
+.create-account{
+  text-decoration: none;
+}
 
 .btn-orange {
   padding: 20px 50px;
